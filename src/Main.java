@@ -12,7 +12,6 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         Random random = new Random();
 
-        // Criando usuário com senha criptografada
         String username = "admin";
         String rawPassword = "123456";
         String hashedPassword = PasswordUtil.hashPassword(rawPassword);
@@ -24,7 +23,6 @@ public class Main {
 
         while (!user.isBlocked()) {
 
-            // Simulando IP aleatório
             String ipAddress = generateRandomIP(random);
 
             System.out.print("Digite o usuário: ");
