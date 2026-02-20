@@ -18,14 +18,13 @@ public class SecurityLogger {
         String timestamp = LocalDateTime.now().format(formatter);
         String formattedMessage = "[SECURITY LOG] " + timestamp + " - " + message;
 
-        // Exibe no console
         System.out.println(formattedMessage);
 
-        // Grava no arquivo
         try (PrintWriter writer = new PrintWriter(new FileWriter(LOG_FILE, true))) {
             writer.println(formattedMessage);
         } catch (IOException e) {
             System.out.println("Erro ao escrever no arquivo de log.");
         }
     }
+
 }
